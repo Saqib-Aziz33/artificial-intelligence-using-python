@@ -18,3 +18,39 @@ DigiSkills offers this course through its online training program. The course is
 ## Official course page
 
 [DigiSkills — Artificial Intelligence using Python](https://www.digiskills.pk/CourseDetails.aspx?Id=AIP301)
+
+## Set up the repository
+
+You will need Python 3 installed. Run the following commands from the repository's root folder.
+
+### Windows PowerShell
+
+```powershell
+# 1. Create a virtual environment
+python -m venv venv
+
+# 2. Activate it
+.\venv\Scripts\Activate.ps1
+
+# 3. Install the project dependencies
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+### macOS or Linux
+
+```bash
+# 1. Create a virtual environment
+python3 -m venv venv
+
+# 2. Activate it
+source venv/bin/activate
+
+# 3. Install the project dependencies
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+After setup, start JupyterLab with `jupyter lab` and open [`python/practice.ipynb`](python/practice.ipynb) to practise Python. The `python/` folder is also where you can add your own Python practice files and notebooks.
+
+When you are finished, leave the virtual environment by running `deactivate` in the terminal.
