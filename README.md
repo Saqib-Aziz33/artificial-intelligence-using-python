@@ -26,6 +26,7 @@ The resources below were checked on **December 5, 2026**. They are free to read 
 ### Python and data basics
 
 - [The Python Tutorial](https://docs.python.org/3/tutorial/) — official Python guide covering the language basics. It is most useful once you have started writing small programs.
+- [GeeksforGeeks: Python Programming Language Tutorial](https://www.geeksforgeeks.org/python/python-programming-language-tutorial/) — a broad tutorial with beginner topics, examples, practice questions, and later sections on data science and machine-learning libraries.
 - [Google's Python Class](https://developers.google.com/edu/python) — free notes, videos, and exercises for learning Python.
 - [Kaggle Learn: Python](https://www.kaggle.com/learn/python) — short, interactive lessons and exercises; Kaggle lists its Learn courses as no cost.
 - [Kaggle Learn: Pandas](https://www.kaggle.com/learn/pandas) — hands-on practice selecting, cleaning, and summarizing tabular data.
