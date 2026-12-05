@@ -19,6 +19,40 @@ DigiSkills offers this course through its online training program. The course is
 
 [DigiSkills — Artificial Intelligence using Python](https://www.digiskills.pk/CourseDetails.aspx?Id=AIP301)
 
+## Free AI and Python learning resources
+
+The resources below were checked on **December 5, 2026**. They are free to read or study; some interactive platforms may ask you to create a free account or may have usage limits. A sensible beginner path is to start with Python, practise working with data, then move on to machine learning and deeper AI topics.
+
+### Python and data basics
+
+- [The Python Tutorial](https://docs.python.org/3/tutorial/) — official Python guide covering the language basics. It is most useful once you have started writing small programs.
+- [Google's Python Class](https://developers.google.com/edu/python) — free notes, videos, and exercises for learning Python.
+- [Kaggle Learn: Python](https://www.kaggle.com/learn/python) — short, interactive lessons and exercises; Kaggle lists its Learn courses as no cost.
+- [Kaggle Learn: Pandas](https://www.kaggle.com/learn/pandas) — hands-on practice selecting, cleaning, and summarizing tabular data.
+- [pandas: Getting started tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/) — official, practical tutorials for reading, filtering, plotting, and combining data.
+
+### Machine learning
+
+- [Kaggle Learn: Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) — beginner-friendly exercises that build and evaluate your first prediction models.
+- [Kaggle Learn: Intermediate Machine Learning](https://www.kaggle.com/learn/intermediate-machine-learning) — continue with missing values, categorical data, pipelines, and validation.
+- [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) — a free, hands-on course with explanations, visualizations, and coding exercises. It is easier after basic Python and data skills.
+- [Machine learning in Python with scikit-learn (Inria MOOC)](https://inria.github.io/scikit-learn-mooc/) — a free, self-paced course for learning practical machine learning with scikit-learn.
+
+### Deep learning, computer vision, and language models
+
+- [PyTorch: Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) — step-by-step introduction to tensors, data, models, training, and saving models. Start this after learning basic Python and machine-learning ideas.
+- [TensorFlow tutorials](https://www.tensorflow.org/tutorials/) — free notebook-based lessons, including beginner guides to neural networks and image classification; many can run in Google Colab.
+- [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/) — free course on language models and NLP using the Transformers, Datasets, and Tokenizers libraries. It recommends some Python and deep-learning background, so save it for later.
+
+### Suggested order
+
+1. Practise Python with the repository's `python/practice.ipynb` and one of the Python beginner resources.
+2. Learn Pandas and practise exploring small datasets.
+3. Complete an introductory machine-learning course and build a few small models.
+4. Choose PyTorch or TensorFlow to explore neural networks; then try the Hugging Face course for language models.
+
+You do not need to complete every resource. Pick one course or tutorial at a time and write code along with it. The links above point to free learning materials; hosted notebooks, optional certificates, accounts, or computing resources can have separate terms or limits.
+
 ## Set up the repository
 
 You will need Python 3 installed. Run the following commands from the repository's root folder.
