@@ -12,6 +12,7 @@ DigiSkills offers this course through its online training program. The course is
 
 - [Week 1 — Lecture 1: What Is AI, and Why Does It Matter?](Week%201/lecture-1.md)
 - [Week 1 — Lecture 2: What Will You Learn in This Course?](Week%201/lecture-2.md)
+- [Week 2 — Topic 49: NumPy, Pandas, Matplotlib, and Seaborn](Week%202/topic-49.md)
 
 > These beginner-friendly notes follow the first two DigiSkills video lessons. Check the course platform for the complete lessons and any updates.
 
